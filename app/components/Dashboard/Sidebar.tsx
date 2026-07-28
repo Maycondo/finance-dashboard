@@ -1,22 +1,30 @@
+import "../../globals.css"
 
-
-
+// react icones 
+import { GoHomeFill } from "react-icons/go";
+import { IoWallet } from "react-icons/io5";
+import { FaMoon } from "react-icons/fa";
+import { FaSun } from "react-icons/fa6";
 
 export const Sidebar = () => {
+
     return (
-        <div className="w-64 h-screen bg-gray-800 text-white p-4">
-            <h1 className="text-2xl font-bold mb-4">Dashboard</h1>
-            <ul>
-                <li className="mb-2">
-                    <a href="#" className="hover:text-gray-400">Home</a>
-                </li>
-                <li className="mb-2">
-                    <a href="#" className="hover:text-gray-400">Profile</a>
-                </li>
-                <li className="mb-2">
-                    <a href="#" className="hover:text-gray-400">Settings</a>
-                </li>
-            </ul>
+        <div className="conteiner-sidebar">
+                <ul>
+                    <li className="mb-2">
+                        <a href="#" className="hover:text-gray-400"><GoHomeFill/></a>
+                    </li>
+                    <li className="mb-2">
+                        <a href="#" className="hover:text-gray-400"><IoWallet/></a>
+                    </li>
+                    <li className="mb-2">
+                        <a href="#" className="hover:text-gray-400">Settings</a>
+                    </li>
+                </ul>
+                <div className="buttons-dark-ligh">
+                    <button className="button-dark"><FaSun/></button>
+                     <button className="button-ligh"><FaMoon/></button>
+                </div>
         </div>
     )
 }
