@@ -1,27 +1,84 @@
 :root {
-    --color-background-dashboard: rgba(175, 175, 175, 0.884);
+    --color-background-dashboard: rgba(221, 219, 219, 0.884);
+}
+
+.body {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(206, 0, 0);
+    font-family: "Josefin Sans", sans-serif;
 }
 
 .conteiner-sidebar {
-    height: 100vh;
-    width: 5rem;
+    height: 5rem;
+    width: 100%;
     display: flex;
-    flex-direction: column;
-    justify-content: space-around;
+    justify-content: space-between;
+}
+
+.nav-sidebar {
+    height: 3rem;
+    width: 30%;
+    margin: 2rem 1rem;
+    border-radius: 10rem;
     background-color: var(--color-background-dashboard);
+    border: solid 10px rgb(224, 223, 223);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-sidebar ul {
+    height: 100%;
+    width: 70%;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.li-sidebar {
+    font-size: 1.5rem;
+    color: rgb(20, 20, 20);
+    cursor: pointer;
+    font-family: "Josefin Sans", sans-serif;
+    font-weight: bolder;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .buttons-dark-ligh {
-    height: 3.5rem;
-    width: 3rem;
+    height: 2.5rem;
+    width: 8rem;
+    margin: 2rem 1rem;
     display: flex;
-    flex-direction: column;
-    border-radius: 10%;
-    justify-content: space-between;
-    margin: 0rem 1rem;
-    background-color: rgb(243, 243, 242);
+    border: solid 10px rgb(224, 223, 223);
+    border-radius: 1.5rem;
+    justify-content: space-evenly;
+    background-color: var(--color-background-dashboard);
 }
 
 .button-dark {
     background: none;
+    border: none;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-light {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
